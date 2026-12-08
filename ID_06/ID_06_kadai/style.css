@@ -1,0 +1,71 @@
+
+/* ページ全体 */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  line-height: 1.8;
+  color: #333;
+  background-color: #f4f7fb;
+}
+
+/* ヘッダー */
+header {
+  background-color: #4267a9;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+/* メインコンテンツ */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* セクションと記事の枠 */
+section,
+article {
+  background-color: white;
+  border: 1px solid #d9e1ec;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 大見出し */
+h2 {
+  color: #31568c;
+  border-bottom: 2px solid #9db9e5;
+  padding-bottom: 8px;
+}
+
+/* 小見出し */
+h3 {
+  color: #5277a8;
+  margin-top: 24px;
+}
+
+/* リンク */
+a {
+  color: #245db5;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
